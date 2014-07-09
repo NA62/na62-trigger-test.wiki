@@ -17,7 +17,8 @@ $eventLength2:$listOfROBDataLengths2
 ...
 $eventLengthN:$listOfROBDataLengthsN
 ```
-Thea first two lines of the header file:
+## General information
+The first two lines of the header file:
 <dl>
   <dt>dataFileName</dt>
   <dd>The name of the binary file this header file stores information on</dd>
@@ -29,6 +30,7 @@ Thea first two lines of the header file:
   <dd>The number of simulated events in the data</dd>
 </dl>
 
+## Event based information
 The following lines store information on the events within the binary file:
 <dl>
   <dt>eventLength</dt>
