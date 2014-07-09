@@ -1,0 +1,1 @@
+The output format of the trigger test framework still has to be designed
