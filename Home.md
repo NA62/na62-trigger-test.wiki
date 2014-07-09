@@ -11,3 +11,7 @@ git clone git@github.com:NA62/na62-farm-lib.git
 git clone git@github.com:NA62/na62-trigger-algorithms.git
 git clone git@github.com:NA62/na62-trigger-test.git
 ```
+## Dependencies and compiling the code
+If you have google glog installed you can compile with the symbol "USE_GLOG" added. Otherwise the project only depends on boost (only tested with version 1.55).
+
+So far only compiling within Eclipse is supported. So please import these project into your workspace and run the na62-trigger-test project. You can then go into the ```na62-trigger-test/Debug``` directory to find the binary "na62-trigger-test". Please try ```na62-trigger-test --help```, read the whole wiki or ask Jonas Kunze for more info on how to use the test framework.
