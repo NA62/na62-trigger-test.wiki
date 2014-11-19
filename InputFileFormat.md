@@ -38,3 +38,4 @@ The following lines store information on the events within the binary file:
   <dt>listOfROBDataLengths</dt>
   <dd>A comma separated list of data lengths (in 32bit words) for each ROB</dd>
 </dl>
+The sum of all entries in the ```listOfROBDataLengths``` must be equal to ```eventLength```
