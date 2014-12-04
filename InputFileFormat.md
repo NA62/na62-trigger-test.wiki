@@ -35,7 +35,7 @@ The following lines store information on the events within the binary file:
 <dl>
   <dt>eventLength</dt>
   <dd>Number of long words (32 bit) used to store the current event</dd>
-  <dt>timestamp (since versoin 0.10.0)</dt>
+  <dt>timestamp (since version 0.10.0)</dt>
   <dd>The timestamp of the event</dd>
   <dt>listOfROBDataLengths</dt>
   <dd>A comma separated list of data lengths. The n'th length defines the number of 32-bit words storing raw data for the n'th ROB. Therefore the sum of all length must be equal to eventLength</dd>
