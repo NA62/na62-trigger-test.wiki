@@ -12,10 +12,10 @@ The header file is a colon- and line break separated file. The first two lines s
 ```
 $dataFileName
 $sourceID:$numberOfReadOutBoards:$numberOfEvents
-$eventLength1:$listOfROBDataLengths1
-$eventLength2:$listOfROBDataLengths2
+$eventLength1,$timeStamp1:$listOfROBDataLengths1
+$eventLength2,$timeStamp1:$listOfROBDataLengths2
 ...
-$eventLengthN:$listOfROBDataLengthsN
+$eventLengthN,$timeStampN:$listOfROBDataLengthsN
 ```
 ## General information
 The first two lines of the header file:
@@ -35,6 +35,8 @@ The following lines store information on the events within the binary file:
 <dl>
   <dt>eventLength</dt>
   <dd>Number of long words (32 bit) used to store the current event</dd>
+  <dt>timestamp</dt>
+  <dd>The timestamp of the event</dd>
   <dt>listOfROBDataLengths</dt>
   <dd>A comma separated list of data lengths. The n'th length defines the number of 32-bit words storing raw data for the n'th ROB. Therefore the sum of all length must be equal to eventLength</dd>
 </dl>
