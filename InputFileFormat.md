@@ -12,10 +12,10 @@ The header file is a colon- and line break separated file. The first two lines s
 ```
 $dataFileName
 $sourceID:$numberOfReadOutBoards:$numberOfEvents
-$eventLength1,$timeStamp1:$listOfROBDataLengths1
-$eventLength2,$timeStamp1:$listOfROBDataLengths2
+$eventLength1,$timeStamp1,$eventFineTime1:$listOfROBDataLengths1
+$eventLength2,$timeStamp1,$eventFineTime2:$listOfROBDataLengths2
 ...
-$eventLengthN,$timeStampN:$listOfROBDataLengthsN
+$eventLengthN,$timeStampN,$eventFineTimeN:$listOfROBDataLengthsN
 ```
 ## General information
 The first two lines of the header file:
